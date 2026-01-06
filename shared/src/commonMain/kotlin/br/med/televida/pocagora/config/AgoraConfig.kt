@@ -1,4 +1,4 @@
-package br.med.televida.pocagoraio.config
+package br.med.televida.pocagora.config
 
 data class AgoraConfig(
     val appId: String,

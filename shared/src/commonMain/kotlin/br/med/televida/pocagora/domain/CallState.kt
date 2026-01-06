@@ -1,4 +1,4 @@
-package br.med.televida.pocagoraio.domain
+package br.med.televida.pocagora.domain
 
 /**
  * Representa os diferentes estados possíveis de uma videochamada.

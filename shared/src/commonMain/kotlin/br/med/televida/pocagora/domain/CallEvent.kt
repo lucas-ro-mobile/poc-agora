@@ -1,4 +1,4 @@
-package br.med.televida.pocagoraio.domain
+package br.med.televida.pocagora.domain
 
 /**
  * Representa eventos pontuais que ocorrem durante uma chamada.

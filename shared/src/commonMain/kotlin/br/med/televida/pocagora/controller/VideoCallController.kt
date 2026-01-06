@@ -1,8 +1,8 @@
-package br.med.televida.pocagoraio.controller
+package br.med.televida.pocagora.controller
 
-import br.med.televida.pocagoraio.config.AgoraConfig
-import br.med.televida.pocagoraio.domain.CallEvent
-import br.med.televida.pocagoraio.domain.CallState
+import br.med.televida.pocagora.config.AgoraConfig
+import br.med.televida.pocagora.domain.CallEvent
+import br.med.televida.pocagora.domain.CallState
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow

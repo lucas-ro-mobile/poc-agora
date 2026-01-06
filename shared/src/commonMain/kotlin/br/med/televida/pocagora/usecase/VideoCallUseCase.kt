@@ -1,7 +1,7 @@
-package br.med.televida.pocagoraio.usecase
+package br.med.televida.pocagora.usecase
 
-import br.med.televida.pocagoraio.config.AgoraConfig
-import br.med.televida.pocagoraio.controller.VideoCallController
+import br.med.televida.pocagora.config.AgoraConfig
+import br.med.televida.pocagora.controller.VideoCallController
 
 class VideoCallUseCase(
     val controller: VideoCallController
