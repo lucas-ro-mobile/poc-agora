@@ -1,0 +1,51 @@
+# ===============================
+# Build artifacts (Android / KMP)
+# ===============================
+**/build/
+!src/**/build/
+.gradle
+.kotlin
+
+# ===============================
+# Android / Gradle
+# ===============================
+local.properties
+.externalNativeBuild
+.cxx
+
+# ===============================
+# IDEs
+# ===============================
+.idea
+xcuserdata
+
+# ===============================
+# Apple / Xcode
+# ===============================
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# ===============================
+# iOS build & captures
+# ===============================
+captures
+
+# ===============================
+# Node / Web
+# ===============================
+node_modules/
+
+# ===============================
+# Packages & binaries
+# ===============================
+*.apk
+*.aab
+
+# ===============================
+# OS
+# ===============================
+.DS_Store
